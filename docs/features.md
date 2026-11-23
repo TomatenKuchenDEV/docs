@@ -125,8 +125,6 @@ All of these features are available for free!
 	- Following redirects
 - [Purging/clearing multiple messages with filters](/moderation/purge)
 - [Mass adding and removing roles with filters](/moderation/massactions)
-- [ChatGPT command](/ai/chatgpt)
-- [AI text to image command](/ai/text2img)
 - Image generation and modification
 - "hug" and "sus" image generation
 - [Text translation](/translate)

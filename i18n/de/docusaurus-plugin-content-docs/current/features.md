@@ -125,8 +125,6 @@ Alle diese Funktionen sind kostenlos verfügbar!
 	- Folgen von Weiterleitungen
 - [Löschen von mehreren Nachrichten mit Filtern](/moderation/purge)
 - [Massenhinzufügen bzw. -entfernen von Rollen mit Filtern](/moderation/massactions)
-- [ChatGPT-Befehl](/ai/chatgpt)
-- [KI-Text-zu-Bild-Befehl](/ai/text2img)
 - Bilderstellung und -veränderung
 - "hug"- und "sus"-Bildgenerierung
 - [Textübersetzung](/translate)
