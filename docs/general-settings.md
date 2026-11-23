@@ -14,9 +14,13 @@ You can easily help with translating the bot and adding new languages using [Web
 
 ## Prefix {#prefix}
 
-Here you can enter multiple message command prefixes, which are the text used before commands: `tk!` -> `tk!help`.
+:::warning Deprecated
 
-The prefix of slashcommands cannot be changed as Discord doesn't want to support it.
+Message commands are deprecated and will be removed in a future update. Use slash commands instead.
+
+:::
+
+This setting controls the prefixes for the legacy message commands. Slash command prefixes cannot be changed.
 
 :::tip Multiple bots with slashcommands
 
@@ -26,11 +30,17 @@ If you only want to show the commands of a single bot in the slashcommands selec
 
 ## Deleting message commands {#delete-command}
 
-This option determines whether the message that triggered a command is deleted when using message commands.
+:::warning Deprecated
+
+Message commands are deprecated and will be removed in a future update. This setting only affects the legacy message commands and has no effect on slash commands.
+
+:::
+
+This option determines whether the message that triggered a command is deleted when using legacy message commands.
 
 :::tip Override per command
 
-Using [integrations](/integrations) and the action functions `run` and `delete` or `noDelete` this setting can be changed per commnand.
+Using [integrations](/integrations) and the action functions `run` and `delete` or `noDelete` this setting can be changed per command.
 
 :::
 

@@ -10,7 +10,7 @@ You can find a list of all functions on the [functions page](/category/action-fu
 
 :::
 
-Integrations are pretty much customcommands 2.0 - you can still easily reply to message and slash commands, but you can also use much more triggers for actions.
+Integrations are pretty much customcommands 2.0 - you can easily reply to slash commands, but you can also use many more triggers for actions.
 It is additionally possible to use created integrations on other servers.
 
 Integrations can be managed in the [dashboard](https://tomatenkuchen.com/dashboard/integrations).
@@ -23,7 +23,7 @@ If the UI looks too confusing, try using our [simple mode](https://tomatenkuchen
 
 ## Possible triggers {#trigger}
 
-- Message and/or slash command
+- Slash command
 	- Argument: Slash command description. If this field is empty, no slash command is registered from this action.
 	- Up to 100 slash commands per server.
 - Message context menu

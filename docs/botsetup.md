@@ -33,12 +33,10 @@ If you still need help, please ask on our support server!
 
 ## Command syntax {#syntax}
 
-Commands are always displayed as `command-name <Required argument> Required|argument|with|options [<Optional argument>] <...Argument which allows spaces>`.
+Commands are used as slash commands, e.g. `/command-name <required argument>`. Discord displays the available options and their descriptions, so the syntax is usually self-explanatory.
 
-:::warning Brackets
+:::warning Deprecated message commands
 
-Make sure to omit the brackets when using arguments, they are only used for highlighting.
+The legacy message-command syntax is deprecated and will be removed in a future update. Use slash commands instead.
 
 :::
-
-Slash commands use a different syntax, however to options displayed on Discord are usually self-explanatory.

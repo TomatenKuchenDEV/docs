@@ -20,9 +20,9 @@ Usually, using the in-built polls is preferred now, however, they don't support 
 ## Creating a poll {#create}
 
 1. Open the channel you want to start the poll in.
-2. Run the `poll` slash or message command with the arguments you want.
+2. Run the `/poll` slash command with the arguments you want.
 	- `time`*: The time limit on how the poll should last. After that time was reached, users cannot vote anymore. Use `0` to let the poll run forever.
-	- `title`*: The title of the poll, e.g. "What's your favourite color?" If you're using the message command, you now need to insert the pipe separator (` | `) after it to split title and the possible options.
+	- `title`*: The title of the poll, e.g. "What's your favourite color?"
 	- `options`*: The options which the users can choose from, seperated by commas, e.g. `Red,Yellow,Green,Blue`
 	- `max_votes`: The amount of votes users have. By default every user can only select one option, this can be changed using this setting.
 	- `hide_votes`: Hides the "Votes" button below the embed so users cannot find out who voted for what.

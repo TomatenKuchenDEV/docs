@@ -23,7 +23,7 @@ Mithilfe der Integration [`autotranslate`](https://tomatenkuchen.com/dashboard/i
 	1. Öffne den obrigen Link
 	2. Wähle deinen Server aus
 	3. Klicke auf "Integration verwenden"
-2. Scrolle etwas nach unten, bis du zum Feld "Channel ID" kommst. Dort trägst du die Kanal-ID des Kanals ein, in dem die Nachrichten automatisch übersetzt werden sollen. Die Kanal-ID erhältst du z. B. mit dem Befehl `channelinfo`.
+2. Scrolle etwas nach unten, bis du zum Feld "Channel ID" kommst. Dort trägst du die Kanal-ID des Kanals ein, in dem die Nachrichten automatisch übersetzt werden sollen. Die Kanal-ID erhältst du z. B. mit dem `/channelinfo`-Slashcommand.
 3. Trage die gewünschte Zielsprache ein.
 	- Die Zielsprache ist ein eindeutiger, zwei Zeichen langer Code für eine Sprache.
 	- z. B. `en` für Englisch oder `de` für Deutsch

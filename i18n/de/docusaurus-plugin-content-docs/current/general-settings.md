@@ -14,9 +14,13 @@ Mithilfe von [Weblate](/weblate) kannst du sehr einfach beim Übersetzen des Bot
 
 ## Prefix {#prefix}
 
-Hier können mehrere Message-Command-Prefixe festgelegt werden, also der Text, der vor Befehlen eingegeben wird: `tk!` -> `tk!help`.
+:::warning Veraltet
 
-Der Prefix von Slashcommands lässt sich nicht ändern, da Discord diese Funktion nicht hinzufügen will.
+Message-Commands sind veraltet und werden in einem zukünftigen Update entfernt. Nutze stattdessen Slashcommands.
+
+:::
+
+Diese Einstellung legt die Prefixe für die veralteten Message-Commands fest. Der Prefix von Slashcommands lässt sich nicht ändern.
 
 :::tip Mehrere Bots mit Slashcommands
 
@@ -26,7 +30,13 @@ Wenn du nur die Befehle eines Bots in der Slashcommand-Auswahl sehen willst, erw
 
 ## Message-Commands löschen {#delete-command}
 
-Stellt ein, ob bei der Verwendung von Message-Commands die Nachricht gelöscht wird, die die Ausführung eines Befehls ausgelöst hat.
+:::warning Veraltet
+
+Message-Commands sind veraltet und werden in einem zukünftigen Update entfernt. Diese Einstellung betrifft nur die veralteten Message-Commands und hat keinen Einfluss auf Slashcommands.
+
+:::
+
+Stellt ein, ob bei der Verwendung der veralteten Message-Commands die Nachricht gelöscht wird, die die Ausführung eines Befehls ausgelöst hat.
 
 :::tip Pro Befehl überschreiben
 

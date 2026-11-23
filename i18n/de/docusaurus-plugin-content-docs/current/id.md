@@ -9,4 +9,4 @@ Wenn du den Entwicklermodus bereits aktiviert hast, klicke auf "ID kopieren" bzw
 Wenn es keine Option zum Kopieren der ID gibt, stelle sicher, dass du den Entwicklermodus von Discord aktiviert hast.
 Folge dazu [dem Tutorial von Discord](https://support.discord.com/hc/de/articles/206346498-Wie-finde-ich-meine-Server-ID).
 
-Wenn es einen entsprechenden Botbefehl gibt kannst du auch diesen nutzen, um die ID zu erhalten, z. B. `message id`, `user`, `emoji info`, `channel info`, `role info` und `server`.
+Wenn es einen entsprechenden Botbefehl gibt kannst du auch diesen nutzen, um die ID zu erhalten, z. B. `/message id`, `/user`, `/emoji info`, `/channel info`, `/role info` und `/server`.

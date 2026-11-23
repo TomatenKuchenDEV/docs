@@ -27,12 +27,10 @@ Wenn dir diese nicht weiterhilft, frage gerne auf unserem Support-Server!
 
 ## Befehlssyntax {#syntax}
 
-Prefixbasierte Befehle werden immer mit der Syntax `Befehlsname <Erforderliches Argument> Erforderliches|Argument|mit|Auswahlmöglichkeiten [<Optionales Argument>] <...Argument, welches Leerzeichen zulässt>` angegeben.
+Befehle werden als Slashcommands verwendet, z. B. `/befehlsname <erforderliches Argument>`. Discord zeigt die verfügbaren Optionen und ihre Beschreibungen an, sodass die Syntax meist selbsterklärend ist.
 
-:::warning Klammern
+:::warning Veraltete Message-Commands
 
-Stelle sicher, dass du die spitzen sowie eckigen Klammern weglässt, wenn du Argumente verwendest, sie werden nur zur Hervorhebung verwendet.
+Die veraltete Message-Command-Syntax wird in einem zukünftigen Update entfernt. Nutze stattdessen Slashcommands.
 
 :::
-
-Slashcommands verwenden eine andere Syntax, jedoch sind die Optionen mit der in Discord angezeigten zusätzlichen Beschreibung meist aussagekräftig genug.

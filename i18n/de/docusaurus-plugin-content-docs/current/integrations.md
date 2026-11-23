@@ -10,7 +10,7 @@ Eine Liste aller Funktionen findest du auf der [Funktionen-Seite](/category/acti
 
 :::
 
-Integrationen sind im Prinzip Customcommands 2.0 - du kannst immer noch einfach auf Message- und Slashcommands antworten, aber du hast zusätzlich die Möglichkeit, viele weitere Auslöser für Aktionen zu nutzen.
+Integrationen sind im Prinzip Customcommands 2.0 - du kannst einfach auf Slashcommands antworten, aber du hast zusätzlich die Möglichkeit, viele weitere Auslöser für Aktionen zu nutzen.
 Außerdem ist es möglich, erstellte Integrationen auf anderen Servern zu verwenden.
 
 Integrationen können im [Dashboard](https://tomatenkuchen.com/dashboard/integrations) verwaltet werden.
@@ -23,7 +23,7 @@ Wenn dir das Dashboard zu kompliziert erscheint, probiere unseren [einfachen Mod
 
 ## Mögliche Auslöser {#trigger}
 
-- Nachrichten- und/oder Slashcommand
+- Slashcommand
 	- Argument: Slashcommand-Beschreibung. Wenn leer wird kein Slashcommand von dieser Aktion registriert.
 	- Maximal 100 Slashcommands pro Server.
 - Nachrichten-Kontextmenü

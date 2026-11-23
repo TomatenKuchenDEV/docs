@@ -23,7 +23,7 @@ Using the integration [`autotranslate`](https://tomatenkuchen.com/dashboard/inte
 	1. Open the above link
 	2. Select your server
 	3. Click on "Use integration"
-2. Scroll down until you can see the field "Channel ID". Enter the channel ID there from which channel messages should be translated automatically. You can get the channel ID e.g. using the command `channelinfo`.
+2. Scroll down until you can see the field "Channel ID". Enter the channel ID there from which channel messages should be translated automatically. You can get the channel ID e.g. using the `/channelinfo` slash command.
 3. Enter the target language.
 	- The target language is a unique, two-letter code for a language
 	- e.g. `en` for English or `de` for German
